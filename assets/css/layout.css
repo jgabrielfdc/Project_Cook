@@ -1,0 +1,30 @@
+.main__container{
+    display:flex;
+    box-sizing: border-box;
+    outline:1px solid #000;
+    flex-direction: column;
+    height: 100dvh !important;
+
+    & > * {
+        width:clamp(445px,28em,500px);
+        background-color: #21d4d4;
+        outline: 1px solid #555;
+    }
+
+    & #dashboard__container{
+        & ul{
+            list-style: none;
+        }
+    }
+
+    & #container__app{
+        position: fixed;
+        top:3.48em;
+        bottom:3.47em;
+    }
+
+    & #sections__navbar{
+        margin-top:auto;
+        z-index: 2;
+    }
+}

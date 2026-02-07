@@ -18,11 +18,6 @@ class Plate {
 		})?.children[0] || null;
 	}
 
-	// Jogar fora (a ser implementado futuramente)
-	trashItem() {
-		// Placeholder para descarte de itens
-	}
-
 	getPlate(target) {
 		try {
 			const firstChildren = this.plateGroup

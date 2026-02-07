@@ -1,20 +1,24 @@
-//* # Objetos
-import soda from "./content/Objects/soda.js";
-import bread from "./content/Objects/bread.js";
-import cheese from "./content/Objects/cheese.js";
-import customer from "./content/Objects/Customer.js";
-import grill from "./content/Objects/grill.js";
-import lettuce from "./content/Objects/lettuce.js";
-import meat from "./content/Objects/meat.js";
-import plate from "./content/Objects/Plate.js";
-import trash from "./content/Objects/Trash.js";
+// //* # Objetos
+import page from "./controller/PageController.js";
+// import soda from "./content/Objects/soda.js";
+// import bread from "./content/Objects/bread.js";
+// import cheese from "./content/Objects/cheese.js";
+// import lettuce from "./content/Objects/lettuce.js";
+// import meat from "./content/Objects/meat.js";
 
-//* # Componentes GUI
-import recipe_book from "./content/UI/RecipeBook.js";
-import coins from "./content/UI/coins.js";
+// //* # Componentes GUI
+// import recipe_book from "./content/UI/RecipeBook.js";
 
-let audio=document.getElementById('musica_ambiente');
+// let audio=document.getElementById('musica_ambiente');
 
-let trilha_sonora=new Audio(getSound("balcao"));
+// let trilha_sonora=new Audio(getSound("balcao"));
 
-trilha_sonora.play();
+toArray(getElement('navigation').querySelectorAll('button')).forEach((item)=>{
+    item.onclick=(event)=>{
+        event.preventDefault();
+        let pageName=event.target.name;
+        page.pageSwitcher(pageName);
+    }
+})
+
+// trilha_sonora.play();
