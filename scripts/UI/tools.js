@@ -18,3 +18,7 @@ this.getImage=function(image){
 this.getSound=function(sound){
 	return `./assets/media/${sound}.mp3`;
 }
+
+this.newElement=function(element){
+	return document.createElement(element)
+}

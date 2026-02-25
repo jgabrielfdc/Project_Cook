@@ -42,3 +42,89 @@
 		}
 	}
 }
+
+#balcony__container{
+	overflow: hidden;
+	display: flex;
+	box-sizing: border-box;
+	flex-direction:column;
+	height:37.41em;
+	background-color: #a9a9a9;
+
+	& #customer__container{
+		height:22.40em;
+		display:flex;
+		justify-content: space-between;
+		align-items:end;
+		padding:0px;
+		gap:0px;
+		margin:0px;
+		& .customer{
+			padding:0px;
+			margin:0px;
+			display:flex;
+			flex-direction: column;
+			gap:10px;
+			& .customer__order{
+				display:flex;
+				justify-content: space-between;
+				align-items: center;
+				flex-direction: column;
+				gap:4px;
+				& .orders__list{
+					display:flex;
+					flex-direction: row;
+					list-style: none;
+					gap:0.37em;
+					padding:0.2em;
+					& li{
+						display:flex;
+						align-items: center;
+						background-color: #fff;
+						padding:2px;
+						padding-bottom:0.06em;
+						border-radius:5px;
+						outline:2px dashed #f00;
+						& img{
+							transform:translate(0%, 5%);
+							height:1.56em;
+							width:1.87em;
+
+							& .checked{
+								background-color: #f00b;
+								filter:url('../img/x.png');
+							}
+						}
+					}
+				}
+
+				& progress{
+					width:110px;
+					height:6px;
+					outline:0.5px solid #858585;
+					border-radius: 15px;
+					
+						&.happy::-webkit-progress-value{
+							background-color: #0F0;
+						}
+						&.neutral::-webkit-progress-value{
+							background-color: #00c3ff;
+						}
+						&.angry::-webkit-progress-value{
+							background-color: #F00;
+						}	
+				}
+			}		
+			& img{
+				&.customer__visual{
+					gap:0px;
+					padding:0px;
+				}
+			}
+		}
+	}
+	& #cashier__container{
+		height: 15em;
+		background-color: #696969;
+	}
+}

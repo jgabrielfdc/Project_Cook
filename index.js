@@ -12,13 +12,26 @@ import page from "./controller/PageController.js";
 // let audio=document.getElementById('musica_ambiente');
 
 // let trilha_sonora=new Audio(getSound("balcao"));
-
-toArray(getElement('navigation').querySelectorAll('button')).forEach((item)=>{
+let actualSection=undefined;
+// getElement('navigation').querySelectorAll('button')
+toArray($('#navigation button')).forEach((item)=>{
     item.onclick=(event)=>{
+
+        // Verifica qual botão foi selecionado e adiciona destaque
+        if(actualSection!==undefined){
+            $(actualSection).css('background-color','transparent');
+        }
+        actualSection=$(event.target)
+        $(actualSection).css('background-color','#08000034')
+
+        // Evita de recarregar a pagina
         event.preventDefault();
+
+        // Recupera o nome da sessão a ser apresentada
         let pageName=event.target.name;
+
+        // Altera a sessão de acordo com o clicado atualmente
         page.pageSwitcher(pageName);
     }
 })
-
 // trilha_sonora.play();

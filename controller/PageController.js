@@ -1,21 +1,30 @@
+let actualSection=$("#balcony__container");
 class PageController{
     pageSwitcher(page){
-        let container=$('#container__app');
         switch(page){
-            case "balcony":
-                console.log("Balcão");
-                // container.load('./clients.html');
+            case "balcony":  
+                this.setActualPage(page)
                 break;
             case "kitchen":
-                console.log("Cozinha")
+                this.setActualPage(page)
                 break;
             case "office":
-                console.log("Escritorio")
+                this.setActualPage(page)
                 break;
             default:
-                console.log("Pagina Inexistente")
                 break;
         }
+    }
+
+    setActualPage(page){
+        // Verifica se já existe alguma sessão sendo apresentada 
+        $(actualSection).css('z-index',2);
+
+        // Seleciona a sessão a ser apresentada 
+        actualSection=$(`#${page}__container`);
+
+        // Altera seu index para que fique visivel
+        $(actualSection).css('z-index',3);
     }
 }
 

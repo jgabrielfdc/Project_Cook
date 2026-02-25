@@ -1,4 +1,22 @@
+*{
+    margin:0px;
+    padding:0px;
+    gap:0px;
+}
+html{
+    background-color: #923414;
+    width:100vw;
+    height:100dvh;
+}
+
+body{
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+
 .main__container{
+    position:relative;
     display:flex;
     box-sizing: border-box;
     outline:1px solid #000;
@@ -13,18 +31,92 @@
 
     & #dashboard__container{
         & ul{
+            display:flex;
+            align-items: center;
             list-style: none;
+            height:3.48em;
+            list-style: none;
+
+            & > li{
+                width:5em;
+                height:inherit;
+                background-color: #923414;
+            }
+
+            & .dinner__name{
+                width: 18em;
+                height: inherit;
+                background-color: yellow;
+                align-self:flex-start;
+                padding-top:8px;
+                display:flex;
+                flex-direction: column;
+                justify-content: space-between;
+
+                & #dinner__title{
+                    display:flex;
+                    justify-content: center;
+                }
+                & .dinner__popularity{
+                    display: flex;
+                    justify-content: center;
+                    & ul{
+                        height:min-content;
+                        justify-content: space-evenly;
+                        width:50%;
+                        display:inline-flex;
+                        flex-direction: row;
+                        padding:0px;
+                        margin:0px;
+                        & li{
+                            width:fit-content;
+                            background-color: transparent;
+                        }
+                    }
+                }
+            }
         }
     }
 
     & #container__app{
-        position: fixed;
+        position: absolute;
         top:3.48em;
-        bottom:3.47em;
+        bottom:3.48em;
     }
 
     & #sections__navbar{
         margin-top:auto;
         z-index: 2;
+        height:3.47em;
+        & ul{
+            width:100%;
+            height:100%;
+            display: flex;
+            justify-content:space-around;
+            align-items: center;
+            display: inline-flex;
+            flex-direction: row;
+            list-style: none;
+            & li{
+                background-color: #FFD284;
+                display:flex;
+                height:3.47em;
+                width:33%;
+                padding: 0px;
+                margin:0px;
+                & button{
+                    background-position: center;
+                    background-size: contain;
+                    background-color: transparent;
+                    width:100%;
+                    margin:0px;
+
+                    &:hover{
+                        background-color: #08000034;
+                        transform:scale(105%);
+                    }
+                }
+            }
+        }
     }
 }
